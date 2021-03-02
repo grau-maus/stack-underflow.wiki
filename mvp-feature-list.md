@@ -1,7 +1,7 @@
 
 Faux stack overflow site named stack under flow where we engage in light trolling on the topic of good coding, post memes and spread propaganda for the uber coder. (know it alls).
 
-##1. Account creation, log in, log out, guest/demo login.
+## 1. Account creation, log in, log out, guest/demo login.
 
 * Users can sign up, log in, and log out
 * Users can use a demo log in to try the site.
