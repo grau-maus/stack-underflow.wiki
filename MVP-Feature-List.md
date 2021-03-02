@@ -1,12 +1,12 @@
+# MVP List
 
-Faux stack overflow site named stack under flow where we engage in light trolling on the topic of good coding, post memes and spread propaganda for the uber coder. (know it alls).
+Faux Stack Overflow site named Stack Underflow where we engage in light trolling on the topic of good coding, posting memes, and spreading propaganda for the Uber Coder (know it alls).
 
 ## 1. Account creation, log in, log out, guest/demo login.
 
 * Users can sign up, log in, and log out
 * Users can use a demo log in to try the site.
 * Users can't use certain features (comment or post) without logging in
-
 * When a user logs in, they will be directed to their profile page
 * When a user logs out, they will be a landing page that shows them the most recent post on stack underflow.
 
@@ -20,10 +20,12 @@ Faux stack overflow site named stack under flow where we engage in light trollin
 * On the homepage, users will see a box where the number of answers/comments that have been posted.
 
 ## 4. Answering questions
+
 * Only logged in users can answer questions
 * Logged in users can edit their answers
 
 ## 5. Upvote / Downvote answers
+
 * Only logged in users can up/down vote
 
 ## 6. Searching for questions
@@ -32,6 +34,7 @@ Faux stack overflow site named stack under flow where we engage in light trollin
 * Users can refine searches by date (most recent) and number of upvotes (highest positive votes) 
 
 ## 7. Production README
+
 * Brief explanation of what the app is and does.
 * How to start development environment
 * Technologies used
@@ -42,6 +45,7 @@ Faux stack overflow site named stack under flow where we engage in light trollin
 * Code snippets to highlight the best code
 
 ## 8. Bonus Features
+
 * When posting/commenting users can code snippets and answers
 * Bounty and reputation- users can gain reputation by answering questions that have a bounty (the post's author puts the bounty on the question to draw more attention)
 * Questions can be sorted by relevance, newest or by number of votes
