@@ -5,7 +5,7 @@
 ### Sign Up
 
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-  * When I'm on the /signup page:
+  * When I'm on the `/signup` page:
     * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the sign-up form.
       * So that I can seamlessly access the site's functionality
@@ -16,7 +16,7 @@
 ### Log in
 
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-  * When I'm on the /login page:
+  * When I'm on the `/login` page:
     * I would like to be able to enter my email and password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the log-in form.
       * So that I can seamlessly access the site's functionality
@@ -26,8 +26,8 @@
 
 ### Demo User
 
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
-  * When I'm on either the /signup or /login pages:
+* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
+  * When I'm on either the `/signup` or `/login` pages:
     * I can click on a Demo User button to log me in and allow me access as a normal user.
       * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
@@ -41,34 +41,34 @@
 ### Ask Questions
 
 * As a logged in user, I want to be able to post a new question.
-  * When I'm on the /ask-question page:
+  * When I'm on the `/ask-question` page:
     * I can write and submit a new question.
       * So I can view the 10 most recent posts.
 
 ### Answering Questions
 
 * As a logged in user, I want to be able to answer any question
-  * When I'm on the /answer-question page:
+  * When I'm on the `/answer-question` page:
     * I can write and submit an answer, image URL, or code snippet on any question.
 
 ### Viewing Questions
 
 * As a logged in or logged out user, I want to be able to view a selection of the most recent questions.
-  * When I'm on the /questions page:
+  * When I'm on the `/questions` page:
     * I can view the most recently posted questions.
       * So that I can read and interact with the thoughts and memes of the uber coders.
 
 ### Update Questions
 
 * As a logged in user I want to be able to edit my questions by clicking an Edit button associated with the question anywhere that question appears.
-  * When I'm on the /questions, /questions/:id, or /users/:id/questions pages:
+  * When I'm on the `/questions`, `/questions/:id`, or `/users/:id/questions` pages:
     * I can click Edit to make permanent changes to questions I have posted
       * So that I can fix any spelling errors or regrettable or unintentional trolling I make in my questions.
 
 ### Deleting Questions and Answers
 
 * As a logged in user I want to be able to delete my questions by clicking a Delete button associated with the question anywhere that question appears.
-  * When I'm on the /questions, /questions/:id, or /users/:id/questions pages:
+  * When I'm on the `/questions`, `/questions/:id`, or `/users/:id/questions` pages:
     * I can click Delete to make permanent changes to questions I have posted
       * So that when I realize I've been a dingleberry due to regrettable or unintentional trolling I make in my questions/answers I can easily remove it.
 
