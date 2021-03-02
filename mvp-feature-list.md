@@ -26,13 +26,15 @@ Faux stack overflow site named stack under flow where we engage in light trollin
 * Only logged in users can up/down vote
 
 5. Searching for questions
-* Anyone can search for questions but only logged in users can use the filters for searching
-* Questions can be sorted by relevance, newest or by number of votes
-* Allow searching by tags, user, exact phrase
+
+* Anyone can search for questions & use the search with included words/ phrase
+* Users can refine searches by date (most recent) and number of upvotes (highest positive votes) 
 
 6. Bonus Features
 * When posting/commenting users can code snippets and answers
 * Bounty and reputation- users can gain reputation by answering questions that have a bounty (the post's author puts the bounty on the question to draw more attention)
+* Questions can be sorted by relevance, newest or by number of votes
+* Allow searching by user
 
 7. Production README
 * Brief explanation of what the app is and does.
