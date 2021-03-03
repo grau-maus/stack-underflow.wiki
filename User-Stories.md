@@ -75,9 +75,12 @@
 ### Upvote/Downvote
 
 * As a logged in user I want to be able to downvote questions or upvote answers
-  * When I hover over the downvote option on the question we will see 'This question belongs in the overflow, not the underflow!'
-  * When I hover over the upvote on the answer we will see 'Nice one-liner, uber coder'
-    * So that I pwned the uber coders.
+  * When I hover over the downvote option on the question 
+    * I can see 'This question belongs in the overflow, not the underflow!'
+      * So that I know if the question is too silly to be in stack underflow.
+  * When I hover over the upvote on the answer
+    * I can see 'Nice one-liner, uber coder'
+      * So that I pwned the uber coders.
 
 ### Search
 
