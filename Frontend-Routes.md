@@ -1,36 +1,43 @@
-# /login
-This page displays login.
+# User-facing routes
 
-*  Get /login
-*  Post /login
-*  GET /demo
-*  POST /demo
+## `/login`
 
-# /signup
-This page displays signup.
+This page displays a login form.
 
-*  GET /signup
-*  POST /signup
+*  `Get /login`
+*  `Post /login`
+*  `GET /demo`
+*  `POST /demo`
 
-# /
-This page displays most recent Questions and Votes, as wells as the navigation bar with search and login/signup/demo buttons. Logged in users can also Vote on questions.
+## `/signup`
 
-* GET /
-* GET /search
-* POST /questions/:id/downVotes
-* DELETE /questions/:id/downVotes
+This page displays a signup form.
 
-# /questions
-This page displays a form which a logged in user can craft a new Underflow Question, as well as a navigation bar with search and login/signup buttons. (No logout! You can never leave the Underflow!)
+*  `GET /signup`
+*  `POST /signup`
 
-* POST /questions
+## `/`
 
-# /questions/:id
-This page displays the individual questions with all associated Answers and Votes. Will also display search, login/signup and fake logout (redirects to homepage). If logged in user owns Question this page also displays update, delete and answer button.
+This page displays the Questions and their Votes, as well as the navigation  and search bar, and login/signup/demo buttons. _Logged in users_ can also vote on questions.
 
-* GET `/questions/:id`
-* POST /questions/:id/downVotes
-* DELETE /questions/:id/downVotes
-* POST /questions/:id/answers
-* POST /answers/:id/upVotes
-* DELETE /answers/:id/upVotes
+* `GET /`
+* `GET /search`
+* `POST /questions/:id/downVotes`
+* `DELETE /questions/:id/downVotes`
+
+## `/questions`
+
+This page displays a form with which a logged in user can craft a new Underflow Question, as well as a navigation and search bar, and login/signup buttons. _(No logout! You can never leave the Underflow!)_
+
+* `POST /questions`
+
+# `/questions/:id`
+
+This page displays the individual Question with all of its associated Answers and Votes. It will also display the navigation and search bar, login/signup buttons, as well as a fake logout button that redirects to the homepage. And if the _logged in user_ owns the currently displayed Question, the page also renders an update, delete, and answer button.
+
+* `GET /questions/:id`
+* `POST /questions/:id/answers`
+* `POST /questions/:id/downVotes`
+* `DELETE /questions/:id/downVotes`
+* `POST /answers/:id/upVotes`
+* `DELETE /answers/:id/upVotes`
