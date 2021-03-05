@@ -13,7 +13,7 @@ This page displays signup.
 *  POST /signup
 
 # /
-This page displays most recent Questions and Votes, as wells as the navigation bar with search and login/signup/demo buttons. Logged in users can also Vote on questions. 
+This page displays most recent Questions and Votes, as wells as the navigation bar with search and login/signup/demo buttons. Logged in users can also Vote on questions.
 
 * GET /
 * GET /search
@@ -26,13 +26,11 @@ This page displays a form which a logged in user can craft a new Underflow Quest
 * POST /questions
 
 # /questions/:id
-This page displays the individual questions with all associated Answers and Votes. Will also display search, login/signup and fake logout (redirects to homepage). If logged in user owns Question this page also displays update, delete and answer button. 
+This page displays the individual questions with all associated Answers and Votes. Will also display search, login/signup and fake logout (redirects to homepage). If logged in user owns Question this page also displays update, delete and answer button.
 
-* GET /questions/:id
+* GET `/questions/:id`
 * POST /questions/:id/downVotes
 * DELETE /questions/:id/downVotes
 * POST /questions/:id/answers
 * POST /answers/:id/upVotes
-* DELETE /answers/:id/upVotes 
-
-
+* DELETE /answers/:id/upVotes
