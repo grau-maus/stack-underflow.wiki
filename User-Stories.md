@@ -1,6 +1,6 @@
 # User Stories
 
-## Users
+## Userss
 
 ### Sign Up
 
@@ -75,7 +75,7 @@
 ### Upvote/Downvote
 
 * As a logged in user I want to be able to downvote questions or upvote answers
-  * When I hover over the downvote option on the question 
+  * When I hover over the downvote option on the question
     * I can see 'This question belongs in the overflow, not the underflow!'
       * So that I know if the question is too silly to be in stack underflow.
   * When I hover over the upvote on the answer
