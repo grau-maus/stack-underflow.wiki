@@ -5,7 +5,7 @@
 This page displays a login form.
 
 *  `Get /login`
-*  `Post /login`
+*  `POST /login`
 *  `GET /demo`
 *  `POST /demo`
 
