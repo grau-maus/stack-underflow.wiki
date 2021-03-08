@@ -2,14 +2,14 @@
 
 ## `users`
 
-| column name | data type | details                   |
-|-------------|-----------|---------------------------|
-| id          | integer   | not null, primary key     |
-| username    | string    | not null, unique          |
-| email       | string    | not null, indexed, unique |
-| password    | string    | not null                  |
-| created_at  | datetime  | not null                  |
-| updated-at  | datetime  | not null                  |
+| column name       | data type | details                   |
+|-------------------|-----------|---------------------------|
+| id                | integer   | not null, primary key     |
+| username          | string    | not null, unique          |
+| email             | string    | not null, indexed, unique |
+| hashedPassword    | string    | not null, binary          |
+| created_at        | datetime  | not null                  |
+| updated-at        | datetime  | not null                  |
 
 * index on `email, unique: true`
 
@@ -19,6 +19,7 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | content     | string    | not null              |
+| title       | string    | not null              |
 | userId      | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated-at  | datetime  | not null              |
