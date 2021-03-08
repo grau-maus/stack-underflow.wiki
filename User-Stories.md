@@ -1,6 +1,6 @@
 # User Stories
 
-## Userss
+## Users
 
 ### Sign Up
 
