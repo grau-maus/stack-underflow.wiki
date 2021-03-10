@@ -20,5 +20,3 @@ This web app uses the following API routes to dynamically update the page to cre
   
   * `POST /api/questions/:id/downvotes`
   * `POST /api/answers/:id/upvotes`
-  * `DELETE /api/questions/:id/downvotes`
-  * `DELETE /api/answers/:id/upvotes`
