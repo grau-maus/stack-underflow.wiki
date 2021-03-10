@@ -2,7 +2,7 @@
 
 Faux Stack Overflow site named Stack Underflow where we engage in light trolling on the topic of good coding, posting memes, and spreading propaganda for the Uber Coder (know it alls).
 
-## 1. Account creation, log in, log out, guest/demo login.
+## 1. Account creation, log in, log out, guest/demo login
 
 * Users can sign up, log in, and log out
 * Users can use a demo log in to try the site.
@@ -12,7 +12,7 @@ Faux Stack Overflow site named Stack Underflow where we engage in light trolling
 
 ## 2. Hosting on Heroku
 
-## 3. Asking/posting questions
+## 3. Asking / Posting questions
 
 * Logged in users can delete and edit
 * Logged in users can post and comment 
@@ -44,7 +44,7 @@ Faux Stack Overflow site named Stack Underflow where we engage in light trolling
 * Discussion of both challenges faced and the way the team solved them
 * Code snippets to highlight the best code
 
-## 8. Bonus Features
+## 8. Bonus features
 
 * When posting/commenting users can code snippets and answers
 * Bounty and reputation- users can gain reputation by answering questions that have a bounty (the post's author puts the bounty on the question to draw more attention)
