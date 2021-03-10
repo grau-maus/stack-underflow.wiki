@@ -46,10 +46,10 @@ Faux Stack Overflow site named Stack Underflow where we engage in light trolling
 
 ## 8. Bonus features
 
-* When posting/commenting users can code snippets and answers
+* When posting / commenting users can code snippets and answers
 * Bounty and reputation- users can gain reputation by answering questions that have a bounty (the post's author puts the bounty on the question to draw more attention)
 * Questions can be sorted by relevance, newest or by number of votes
-* Allow searching by user
+* Search users
 
 
 
